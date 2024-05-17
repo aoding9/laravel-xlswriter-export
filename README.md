@@ -414,11 +414,11 @@ return UserExport::make()->export();
 
 如果eachRow中需要调用关联模型，请使用with预加载以优化查询。
 
-仓库中包含几个导出类的demo,如果你已有users表或者areas表，可以尝试使用demo进行导出测试
-
-为了方便自定义排版和修改数据，基类属性和方法都为public，方便子类重写
+仓库中包含几个导出类的demo以供参考
 
 ## 方法属性补充介绍
+
+`$max` 设置最大导出数据量，默认50万
 
 `useFreezePanes()`是否启用表格冻结功能
 
