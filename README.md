@@ -12,36 +12,36 @@ laravel扩展：xlswriter导出
 
 **chunkSize=2000,导出1万条**
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/2ByrnkgGCh.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/01-1w.png)
 
 **chunkSize=50000 导出50万条**
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/4Vt41lzmc6.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/02-50w.png)
 
 
 ## 效果示例
 
 **导出类简单示例**
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/Kt61PhQsZd.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/03-simple.png)
 
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/9Dz0wi42rl.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/04-simple2.png)
 
 
 **自定义组装数据集合（2种方法）**
 
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/BaobtwVQlL.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/05-collection1.png)
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/TjWY5sNSfK.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/06-collection2.png)
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/2X189w4zSP.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/07-collection3.png)
 
 
 **复杂合并及指定单元格样式**
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/26/78338/nkWlNbkX2S.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/08-merge.png)
 
 
 ## 安装
@@ -146,7 +146,7 @@ class UserExport extends BaseExport {
 
 **不使用分页获取，直接导50万条数据的集合，因为要一次保存全部数据，所以内存占用极高**
 
-![laravel扩展：xlswriter导出，自定义复杂合并及样式](https://cdn.learnku.com/uploads/images/202306/21/78338/cXSEyYQNwb.png!large)
+![laravel扩展：xlswriter导出，自定义复杂合并及样式](docs/images/09-usage.png)
 
 方式2、构造函数传参留空，在导出类中重写buildData方法，分页返回集合，适合数据量大的情况
 
